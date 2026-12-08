@@ -1,0 +1,478 @@
+/* CONFIGURAÇÃO GERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU SUPERIOR - MOBILE FIRST */
+.menu {
+    position: relative;
+    width: 100%;
+    min-height: 70px;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background-color: #ffffff;
+    z-index: 100;
+}
+
+/* IMAGEM DO PROJETO */
+.menu-logo img {
+    display: block;
+    max-width: 130px;
+    max-height: 40px;
+    height: auto;
+}
+
+.orange {
+    color: orangered;
+}
+
+.orangea {
+    color: orangered;
+    background-color: rgb(255, 211, 128);
+    border-radius: 10px;
+    height: 5vh;
+    width: 12vw;
+    border: none;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+
+}
+.cu{
+    text-align:center ;
+    align-items: center;
+    justify-content: center;
+}
+.negritos {
+    font-weight: bold;
+}
+
+/* LINKS - ESCONDIDOS NO MOBILE */
+.menu-links {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+
+    padding: 20px;
+    background-color: #ffffff;
+
+    flex-direction: column;
+    gap: 20px;
+
+    box-shadow: 0 4px 8px #00000020;
+    z-index: 101;
+}
+
+/* LINKS QUANDO O MENU ESTIVER ABERTO */
+.menu-links.ativo {
+    display: flex;
+}
+
+/* ESTILO DOS LINKS */
+.menu-links a {
+    color: #222222;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s ease-in, 0.3s ease-out;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.menu-links a:hover {
+    color: #e85d24;
+    border-bottom: 3px solid  #e85d24;
+    padding: 1.25vh;
+
+}
+
+/* BOTÃO - ESCONDIDO NO MOBILE */
+.menu-botao {
+    display: none;
+}
+
+.menu-botao a {
+    display: inline-block;
+    padding: 12px 24px;
+
+    background-color: #e85d24;
+    color: #ffffff;
+
+    text-decoration: none;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: all 0.3s ease-in, 0.3s ease-out;
+}
+.menu-botao a:hover{
+    background: #c94f1e;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* ÍCONE MOBILE */
+.menu-mobile {
+    display: block;
+    width: 28px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.menu-mobile span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    margin: 5px 0;
+
+    background-color: #222222;
+    border-radius: 3px;
+}
+
+/* DESKTOP */
+@media (min-width: 769px) {
+
+    .menu {
+        min-height: 80px;
+        padding: 15px 5%;
+        gap: 30px;
+    }
+
+    .menu-logo img {
+        max-width: 160px;
+        max-height: 50px;
+    }
+
+    /* LINKS VISÍVEIS NA HORIZONTAL */
+    .menu-links,
+    .menu-links.ativo {
+        position: static;
+        display: flex;
+
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+
+        width: auto;
+        padding: 0;
+
+        box-shadow: none;
+    }
+
+    /* BOTÃO VISÍVEL NO DESKTOP */
+    .menu-botao {
+        display: block;
+    }
+
+    /* ÍCONE ESCONDIDO NO DESKTOP */
+    .menu-mobile {
+        display: none;
+    }
+
+    /*imagens*/
+    .negrito {
+        font-weight: bold;
+    }
+
+}
+
+#pacotes {
+    background-image: url('img/banner1-mobile.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 400px;
+    text-align: left;
+}
+
+#ofertas {
+    display: flex;
+
+}
+#laranja{
+    color: orange;
+    font-weight: bold;
+}
+#vp{
+    border: none;
+    color: white;
+    background: rgb(255, 94, 36);
+    width: 55vw;
+    height: 5vh;
+    border-radius: 20px;
+    font-size: 15px;
+}
+#ban{
+    width: 100%;
+}
+#sla{
+    margin-left: 6%;
+    position: relative;
+    top: 5%;
+}
+#branco1{
+    font-weight: bold;
+    font-size: 34px;
+}
+.Viagem{
+    display: flex;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+}
+.oranger{
+    font-weight: bold;
+    color: orange;
+}
+#cidades{
+    display: flex;
+    margin-bottom: 15%;
+    margin-left: 5%;
+    gap: 2%;
+}
+#ing{
+    width: 40vw;
+    height: 18vh;
+    border-radius: 10%;
+}
+.ban2{
+    background-image: url(img/banner2.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 20vh;
+    margin-left: 4%;
+    margin-right: 4%;
+    bottom: 30px;
+    border-radius: 5%;
+    position: relative;
+}
+#branco2{
+    font-size: 130%;
+    font-weight: bolder;
+}
+.txt{
+    margin-left: 7%;
+    position: relative;
+    top: 5%;
+}
+.f2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10%;
+}
+#um{
+    gap: 10%;
+}
+#cima{
+    font-weight: bold;
+    color: rgb(11, 1, 44);
+}
+#baixo{
+    color: gray;
+}
+.transp{
+    color: gray;
+    font-weight: bold;
+}
+#mnu{
+    display: flex;
+    gap: 5%;
+    margin-left: 8%;
+}
+.rodape{
+    background-color:#102535;
+    color: gray;
+    padding: 4px;
+}
+#bla{
+    color: #ffffff;
+    position: relative;
+}
+#bla span{
+    color: rgb(0, 191, 255);
+}
+#BU{
+    color: gray;
+}
+#tre{
+    margin-left: 4%;
+    text-align: center;
+}
+@media (min-width:1024px){
+    #pacotes {
+        background-image: url(img/DESKTOP.png);
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: cover;
+        height: 500px;
+       
+        text-align: left;
+        }
+
+    #branco1{
+        color: white;
+        font-weight: 200px;
+        font-size: 100px;
+        padding: 0;
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+    #branco{
+        color: white;
+        font-size: 20px;
+        margin-bottom: 20px;
+        margin-top: 0;
+        font-weight: lighter;
+    
+    }
+    #vp{
+        width: 15%;
+    }
+    .Viagem{
+        display: flex;
+        padding-left:10px ;
+        gap: 80%;
+        
+    }
+    #cidades{
+        height: 20%;
+        width: 25%;
+        display:grid ;
+        justify-content: space-between;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+    }
+    #cidade{
+        display: flex;
+        width: 100%;
+        
+        
+        }
+    #ing{
+        width: 100%;
+
+    }
+    .orangea{
+        width: 20%;
+    }
+    #laranja{
+        text-align: center;
+        position: relative;
+        right: 750px;
+        top: 20px;
+        color: #eb5c23;
+        font-weight:7px ;
+    }
+    #vp:hover{
+        background: #eb5c23;
+        box-shadow: #ff7944  0 3px 3px;
+        cursor: pointer;
+        transform: scale(1.05);
+    }
+    #vp{
+        transition: all 0.3s ease-in, 0.3s ease-out;
+    }
+    .ban2{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+        height: 50vh;
+    }
+    #branco2{
+        font-size: 75px;
+        color: rgb(1, 1, 71);
+        padding: 0;
+        margin: 0;
+        padding-bottom: 10px;
+    }
+    #branco3{
+        color: rgb(1, 1, 71);
+        font-size: 28px;
+        font-weight: 1px; ;
+        position: relative;
+        bottom: 30px;
+        margin-bottom: 0;
+    }
+    #mnu{
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        color: white;
+        padding: 0;
+        margin: 0;
+    }
+    .cim{
+        display: flex;
+        flex-direction: 1;
+    }
+    .f2{
+        display: flex;
+        flex-direction: row;
+    }
+    #um{
+        display: flex;
+        flex-direction: row;
+        gap: 200px;
+        font-size: 20px;
+    }
+    #hr{
+        color: gray;
+    }
+    .oranger{
+        color: #eb5c23;
+        transition: all 0.3s ease-in, 0.3s ease-out;
+    }
+    .oranger:hover{
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+    #logo{
+        display: flex;
+        flex-direction: column;
+    }
+    #bla{
+        padding: 0;
+    }
+    #BU{
+        padding: 0;
+        margin: 0;
+    }
+    .opcoes{
+        gap: 800px;
+        display: flex;
+        flex-direction: row;
+        position: relative;
+        left: 400px;
+    }
+    #fim{
+        display: flex;
+        flex-direction: row;
+        gap: 1000px;
+    }
+    #cidades ing{
+        height: 30vh;
+    }
+    #sla2{
+        display: flex;
+        gap: 20%;
+    }
+    #mnu p{
+        margin: 6px;
+    }
+    #mnu p:hover{
+        cursor: pointer;
+    }
+}
